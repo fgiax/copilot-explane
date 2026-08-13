@@ -1,0 +1,9 @@
+.copilot/session-state/
+files/
+# IDE / editor
+.vscode/
+.idea/
+# OS
+.DS_Store
+
+# Add language-specific ignores when you add code

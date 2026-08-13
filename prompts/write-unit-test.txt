@@ -1,0 +1,6 @@
+Context: Add a focused unit test for behavior Z. Files open: exercises/example-exercise/problem.md, exercises/example-exercise/solution/solution.py, exercises/example-exercise/tests/test_solution.py. Goal: one small, isolated test that documents expected behavior.
+
+Constraints:
+- Use the project's chosen test framework (pytest recommended)
+- Keep test deterministic and independent
+- Name the test to describe the behavior

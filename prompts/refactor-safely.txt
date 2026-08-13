@@ -1,0 +1,5 @@
+Context: Refactor function X for readability without changing public behavior. Files open: target file and tests. Goal: improve naming and structure, keep behavior identical and ensure tests pass.
+
+Constraints:
+- Run or update tests if refactor affects internals
+- Keep changes minimal and add a one-line summary comment at top of file

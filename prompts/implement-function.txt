@@ -1,0 +1,6 @@
+Context: Implement function X to satisfy the tests. Files open: exercises/example-exercise/problem.md, exercises/example-exercise/solution/solution.py, exercises/example-exercise/tests/test_solution.py. Goal: minimal, readable implementation that passes provided tests.
+
+Constraints:
+- Do not modify unrelated files
+- Add or update only the function and its unit tests if necessary
+- Keep changes small and explain one-line rationale in a comment
